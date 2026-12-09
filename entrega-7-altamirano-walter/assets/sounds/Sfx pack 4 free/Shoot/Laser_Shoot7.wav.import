@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b816ewnwsskrd"
+path="res://.godot/imported/Laser_Shoot7.wav-1bcbea5e6f43ca725790a783b7b3acbb.sample"
+
+[deps]
+
+source_file="res://assets/sounds/Sfx pack 4 free/Shoot/Laser_Shoot7.wav"
+dest_files=["res://.godot/imported/Laser_Shoot7.wav-1bcbea5e6f43ca725790a783b7b3acbb.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

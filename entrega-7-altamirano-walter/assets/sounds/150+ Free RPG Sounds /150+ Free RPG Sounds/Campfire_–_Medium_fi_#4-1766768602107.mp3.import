@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://drjekj40ilfvr"
+path="res://.godot/imported/Campfire_–_Medium_fi_#4-1766768602107.mp3-a88fef51455d920694bba4200bdce745.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Campfire_–_Medium_fi_#4-1766768602107.mp3"
+dest_files=["res://.godot/imported/Campfire_–_Medium_fi_#4-1766768602107.mp3-a88fef51455d920694bba4200bdce745.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

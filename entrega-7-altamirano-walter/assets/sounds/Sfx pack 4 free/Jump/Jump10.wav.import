@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dv5mmalo14ipo"
+path="res://.godot/imported/Jump10.wav-448af446e70ab795ff47a42c97e643de.sample"
+
+[deps]
+
+source_file="res://assets/sounds/Sfx pack 4 free/Jump/Jump10.wav"
+dest_files=["res://.godot/imported/Jump10.wav-448af446e70ab795ff47a42c97e643de.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://ctbw2hewfmv5n" path="res://assets/textures/tileset/ruins/Dungeon Ruins Tileset Day.png" id="9"]
 [ext_resource type="Texture2D" uid="uid://cnb73q0156ujd" path="res://assets/textures/mouse/pointer.png" id="10"]
 [ext_resource type="PackedScene" uid="uid://rpwsy0gateds" path="res://src/game/ui/OptionsMenu.tscn" id="11_a078r"]
+[ext_resource type="AudioStream" uid="uid://dumckgdgcu6qq" path="res://assets/sounds/background.mp3" id="12_t4mfc"]
 
 [sub_resource type="AtlasTexture" id="2"]
 atlas = ExtResource("8")
@@ -125,6 +126,13 @@ border_color = Color(0.2901961, 0.2901961, 0.2901961, 1)
 script = ExtResource("1")
 level_manager_scene = ExtResource("4")
 mouse_cursor = ExtResource("10")
+
+[node name="BackgroundMenu" type="AudioStreamPlayer" parent="." unique_id=1929637644]
+stream = ExtResource("12_t4mfc")
+volume_db = 1.0
+autoplay = true
+bus = &"Background"
+parameters/looping = true
 
 [node name="DefaultBackground" parent="." unique_id=5667253 instance=ExtResource("5")]
 

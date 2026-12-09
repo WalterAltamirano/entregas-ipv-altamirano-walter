@@ -7,7 +7,7 @@ extends PlayerState
 func enter() -> void:
 	character.died.emit()
 	character._play_animation(&"die")
-
+	character._play_sfx("res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Enemy_death_–_Monste_#3-1766764302127.mp3")
 
 func exit() -> void:
 	return

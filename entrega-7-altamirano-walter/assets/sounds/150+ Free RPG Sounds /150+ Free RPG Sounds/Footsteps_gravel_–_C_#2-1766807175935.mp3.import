@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://75upy35tjit8"
+path="res://.godot/imported/Footsteps_gravel_–_C_#2-1766807175935.mp3-271fb54f1067fcd9dd805714a238d7ac.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Footsteps_gravel_–_C_#2-1766807175935.mp3"
+dest_files=["res://.godot/imported/Footsteps_gravel_–_C_#2-1766807175935.mp3-271fb54f1067fcd9dd805714a238d7ac.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

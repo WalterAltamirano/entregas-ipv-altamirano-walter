@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://djnu8lpygdcse"
+path="res://.godot/imported/Quest_complete_–_Lon_#1-1766766413148.mp3-5327f97fa588050e18a7e6e8bc9ab7e1.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Quest_complete_–_Lon_#1-1766766413148.mp3"
+dest_files=["res://.godot/imported/Quest_complete_–_Lon_#1-1766766413148.mp3-5327f97fa588050e18a7e6e8bc9ab7e1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

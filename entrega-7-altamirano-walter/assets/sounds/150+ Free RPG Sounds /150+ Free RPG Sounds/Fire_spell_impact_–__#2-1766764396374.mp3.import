@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ydg3bqvlngwh"
+path="res://.godot/imported/Fire_spell_impact_–__#2-1766764396374.mp3-9fd5e8114b551346ef6c6be8991f6121.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Fire_spell_impact_–__#2-1766764396374.mp3"
+dest_files=["res://.godot/imported/Fire_spell_impact_–__#2-1766764396374.mp3-9fd5e8114b551346ef6c6be8991f6121.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

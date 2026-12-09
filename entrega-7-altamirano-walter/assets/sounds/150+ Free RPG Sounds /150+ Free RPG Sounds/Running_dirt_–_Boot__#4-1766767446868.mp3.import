@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://nn88y6u2xwai"
+path="res://.godot/imported/Running_dirt_–_Boot__#4-1766767446868.mp3-eceae9fc4a2310e63624ebd2fc5ded50.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Running_dirt_–_Boot__#4-1766767446868.mp3"
+dest_files=["res://.godot/imported/Running_dirt_–_Boot__#4-1766767446868.mp3-eceae9fc4a2310e63624ebd2fc5ded50.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

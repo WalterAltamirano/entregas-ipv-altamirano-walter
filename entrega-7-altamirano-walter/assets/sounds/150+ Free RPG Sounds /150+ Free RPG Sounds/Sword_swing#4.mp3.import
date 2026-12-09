@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ccd3i2g2ahf14"
+path="res://.godot/imported/Sword_swing#4.mp3-f02473db955bb6e23fe26d0e02a2715c.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Sword_swing#4.mp3"
+dest_files=["res://.godot/imported/Sword_swing#4.mp3-f02473db955bb6e23fe26d0e02a2715c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

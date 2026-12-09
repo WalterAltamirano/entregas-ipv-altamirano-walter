@@ -3,6 +3,7 @@ extends PlayerState
 
 # Al entrar se activa primero la animación "walk"
 func enter() -> void:
+	character._play_sfx("res://assets/sounds/soundza_game_sfx_starter/footsteps/footstep_on_dirt_and_gravel.wav")
 	character._play_animation(&"walk")
 
 
@@ -34,6 +35,8 @@ func update(delta: float) -> void:
 	else:
 		# O aplicamos la animación que corresponde
 		if character.is_on_floor():
+			if not character.player_sfx.playing:
+				character._play_sfx("res://assets/sounds/soundza_game_sfx_starter/footsteps/footstep_on_dirt_and_gravel.wav")
 			character._play_animation(&"walk")
 		else:
 			if character.velocity.y > 0:
@@ -43,6 +46,7 @@ func update(delta: float) -> void:
 
 
 func _on_animation_finished(_anim_name: StringName) -> void:
+	character.player_sfx.stop();
 	return
 
 

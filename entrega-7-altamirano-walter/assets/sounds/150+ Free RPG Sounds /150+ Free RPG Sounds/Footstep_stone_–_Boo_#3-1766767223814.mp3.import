@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cfy3q5jmohsx2"
+path="res://.godot/imported/Footstep_stone_–_Boo_#3-1766767223814.mp3-de5ea439c33cd17e512a2958bd470841.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Footstep_stone_–_Boo_#3-1766767223814.mp3"
+dest_files=["res://.godot/imported/Footstep_stone_–_Boo_#3-1766767223814.mp3-de5ea439c33cd17e512a2958bd470841.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

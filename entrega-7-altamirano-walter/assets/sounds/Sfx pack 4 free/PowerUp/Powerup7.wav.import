@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b0rb78lw0dclk"
+path="res://.godot/imported/Powerup7.wav-b8b03e31dc834d77110371b53ae5aeec.sample"
+
+[deps]
+
+source_file="res://assets/sounds/Sfx pack 4 free/PowerUp/Powerup7.wav"
+dest_files=["res://.godot/imported/Powerup7.wav-b8b03e31dc834d77110371b53ae5aeec.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

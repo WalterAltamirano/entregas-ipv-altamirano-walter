@@ -20,12 +20,14 @@ signal stamina_changed(current_stamina, max_stamina)
 @warning_ignore("unused_signal")
 signal died()
 
+@onready var player_sfx = $PlayerSfx
 @onready var weapon_manager: Node = $WeaponManager
 @onready var body_animations: AnimationPlayer = $BodyAnimations
 @onready var body_pivot: Node2D = $BodyPivot
 @onready var body: Sprite2D = %Body
 @onready var floor_raycasts: Array = $FloorRaycasts.get_children()
 
+@export var sfx: AudioStream;
 @export var acceleration: float = 3750.0 # Lo multiplicamos por delta, asi que es 60.0 / (1.0 / 60.0)
 @export var h_speed_limit: float = 300.0
 @export var jump_speed: int = 500
@@ -246,3 +248,7 @@ func _remove() -> void:
 func _play_animation(animation: StringName) -> void:
 	if body_animations.has_animation(animation):
 		body_animations.play(animation)
+
+func _play_sfx(sfx: StringName) -> void:
+	player_sfx.stream = load(sfx);
+	player_sfx.play();

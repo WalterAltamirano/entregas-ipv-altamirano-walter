@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dibofdm240r8v"
+path="res://.godot/imported/Blessing_applied_–_L_#4-1766768699835.mp3-c007a1ef7eaebf3431a8cc6cef451bdd.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Blessing_applied_–_L_#4-1766768699835.mp3"
+dest_files=["res://.godot/imported/Blessing_applied_–_L_#4-1766768699835.mp3-c007a1ef7eaebf3431a8cc6cef451bdd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

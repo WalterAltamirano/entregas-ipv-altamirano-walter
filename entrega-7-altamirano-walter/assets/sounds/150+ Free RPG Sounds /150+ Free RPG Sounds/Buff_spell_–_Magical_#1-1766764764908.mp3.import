@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dqffihytvlkd"
+path="res://.godot/imported/Buff_spell_–_Magical_#1-1766764764908.mp3-fc485930f4af9826bf289b70d6335e4f.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Buff_spell_–_Magical_#1-1766764764908.mp3"
+dest_files=["res://.godot/imported/Buff_spell_–_Magical_#1-1766764764908.mp3-fc485930f4af9826bf289b70d6335e4f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

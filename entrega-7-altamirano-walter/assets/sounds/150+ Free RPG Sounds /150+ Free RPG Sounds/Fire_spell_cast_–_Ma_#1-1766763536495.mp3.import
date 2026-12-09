@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://byhvgb48g5h0y"
+path="res://.godot/imported/Fire_spell_cast_–_Ma_#1-1766763536495.mp3-bfa2a35377c8b99d0555a5e43e99c72d.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Fire_spell_cast_–_Ma_#1-1766763536495.mp3"
+dest_files=["res://.godot/imported/Fire_spell_cast_–_Ma_#1-1766763536495.mp3-bfa2a35377c8b99d0555a5e43e99c72d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

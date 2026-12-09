@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://lsk550t678qh"
+path="res://.godot/imported/Inventory_open_–_UI__#4-1766765856604.mp3-2fbaaaf32d7864728a0c69904a303b42.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Inventory_open_–_UI__#4-1766765856604.mp3"
+dest_files=["res://.godot/imported/Inventory_open_–_UI__#4-1766765856604.mp3-2fbaaaf32d7864728a0c69904a303b42.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

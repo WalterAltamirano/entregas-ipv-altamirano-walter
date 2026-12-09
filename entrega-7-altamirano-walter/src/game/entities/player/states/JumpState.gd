@@ -8,7 +8,7 @@ var jumps: int = 0
 func enter() -> void:
 	character.velocity.y = -character.jump_speed
 	character._play_animation(&"jump")
-
+	character._play_sfx("res://assets/sounds/Sound Jump/sound2.mp3");
 
 func exit() -> void:
 	jumps = 0
@@ -23,6 +23,7 @@ func handle_input(event: InputEvent) -> void:
 	elif event.is_action_pressed(&"jump") && jumps < jumps_limit:
 		jumps += 1
 		character.velocity.y = -character.jump_speed
+		character._play_sfx("res://assets/sounds/Sound Jump/sound2.mp3");
 		character._play_animation(&"jump")
 
 
@@ -42,8 +43,6 @@ func update(delta: float) -> void:
 			character._play_animation(&"fall")
 		else:
 			character._play_animation(&"jump")
-
-
 # En este callback manejamos, por el momento, solo los impactos
 func handle_event(event: StringName, ...values: Array) -> void:
 	match event:

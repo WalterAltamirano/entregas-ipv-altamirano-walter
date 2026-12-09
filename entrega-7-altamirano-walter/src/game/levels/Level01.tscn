@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://875pni53x43l"]
 
 [ext_resource type="Script" uid="uid://ct7mnbsl5u04o" path="res://src/game/levels/LevelDefault.gd" id="1_6tm4t"]
+[ext_resource type="AudioStream" uid="uid://bgo5mqphrdt0y" path="res://assets/sounds/backgroundLevel.mp3" id="2_7aknm"]
 [ext_resource type="PackedScene" uid="uid://bqyr8idg6ryul" path="res://src/game/environment/DefaultBackground.tscn" id="2_l724n"]
 [ext_resource type="PackedScene" uid="uid://by8g1kblaxki3" path="res://src/game/ui/GUI.tscn" id="2_sbuhd"]
 [ext_resource type="TileSet" uid="uid://dvewglkioxu04" path="res://src/game/levels/tilesets/tileset_desert1.tres" id="3_uyki1"]
@@ -251,6 +252,11 @@ size = Vector2(40.5, 765)
 
 [node name="Level" type="Node" unique_id=79730427]
 script = ExtResource("1_6tm4t")
+
+[node name="BackgroundLevel" type="AudioStreamPlayer" parent="." unique_id=1383783703]
+stream = ExtResource("2_7aknm")
+autoplay = true
+bus = &"Background"
 
 [node name="UILayer" type="CanvasLayer" parent="." unique_id=1894672975]
 process_mode = 3

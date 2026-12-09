@@ -1,4 +1,4 @@
-[gd_scene load_steps=20 format=3 uid="uid://dvm2rslkg23fn"]
+[gd_scene format=3 uid="uid://dvm2rslkg23fn"]
 
 [ext_resource type="Script" uid="uid://k6lgg24n4g0n" path="res://src/game/entities/player/Player.gd" id="1"]
 [ext_resource type="Texture2D" uid="uid://dhtokuwmgphp" path="res://assets/textures/player/player_sheet.png" id="2"]
@@ -228,7 +228,7 @@ _data = {
 atlas = ExtResource("2")
 region = Rect2(0, 0, 288, 160)
 
-[node name="Player" type="CharacterBody2D"]
+[node name="Player" type="CharacterBody2D" unique_id=982051678]
 texture_filter = 1
 collision_layer = 2
 collision_mask = 11
@@ -240,81 +240,83 @@ push_force = 160.0
 stamina_recovery_time = 2.0
 stamina_recovery_delay = 0.1
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="PlayerSfx" type="AudioStreamPlayer" parent="." unique_id=500416254]
+volume_db = 4.968
+bus = &"sfx"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=663283788]
 position = Vector2(0, -8)
 shape = SubResource("1")
 
-[node name="StateMachine" type="Node" parent="." node_paths=PackedStringArray("character", "start_state", "states_list")]
+[node name="StateMachine" type="Node" parent="." unique_id=1092218294 node_paths=PackedStringArray("character", "start_state", "states_list")]
 script = ExtResource("2_brwq7")
 character = NodePath("..")
 start_state = NodePath("Idle")
 states_list = [NodePath("Idle"), NodePath("Walk"), NodePath("Dead"), NodePath("Jump"), NodePath("Dash")]
 
-[node name="Idle" type="Node" parent="StateMachine"]
+[node name="Idle" type="Node" parent="StateMachine" unique_id=18781257]
 script = ExtResource("3_dky6r")
 state_id = &"idle"
 
-[node name="Walk" type="Node" parent="StateMachine"]
+[node name="Walk" type="Node" parent="StateMachine" unique_id=1474931402]
 script = ExtResource("4_4cd8d")
 state_id = &"walk"
 
-[node name="Jump" type="Node" parent="StateMachine"]
+[node name="Jump" type="Node" parent="StateMachine" unique_id=1589545635]
 script = ExtResource("5_abpcd")
 state_id = &"jump"
 
-[node name="Dash" type="Node" parent="StateMachine"]
+[node name="Dash" type="Node" parent="StateMachine" unique_id=1452683321]
 script = ExtResource("6_u4pco")
 dash_time = 0.2
 speed_multiplier = 3.0
 dash_cooldown_color = Color(0.40784314, 0.43137255, 1, 1)
 state_id = &"dash"
 
-[node name="DashCooldown" type="Timer" parent="StateMachine/Dash"]
+[node name="DashCooldown" type="Timer" parent="StateMachine/Dash" unique_id=1758807246]
 one_shot = true
 
-[node name="Dead" type="Node" parent="StateMachine"]
+[node name="Dead" type="Node" parent="StateMachine" unique_id=1313229812]
 script = ExtResource("5_tse5b")
 state_id = &"dead"
 
-[node name="BodyAnimations" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_wjetm")
-}
+[node name="BodyAnimations" type="AnimationPlayer" parent="." unique_id=1478787629]
+libraries/ = SubResource("AnimationLibrary_wjetm")
 
-[node name="FloorRaycasts" type="Node2D" parent="."]
+[node name="FloorRaycasts" type="Node2D" parent="." unique_id=543557957]
 
-[node name="RayCast2D1" type="RayCast2D" parent="FloorRaycasts"]
+[node name="RayCast2D1" type="RayCast2D" parent="FloorRaycasts" unique_id=1571459351]
 enabled = false
 target_position = Vector2(0, 5)
 
-[node name="RayCast2D2" type="RayCast2D" parent="FloorRaycasts"]
+[node name="RayCast2D2" type="RayCast2D" parent="FloorRaycasts" unique_id=1010534502]
 position = Vector2(-3, 0)
 enabled = false
 target_position = Vector2(0, 5)
 
-[node name="RayCast2D3" type="RayCast2D" parent="FloorRaycasts"]
+[node name="RayCast2D3" type="RayCast2D" parent="FloorRaycasts" unique_id=530226050]
 position = Vector2(3, 0)
 enabled = false
 target_position = Vector2(0, 5)
 
-[node name="BodyPivot" type="Node2D" parent="."]
+[node name="BodyPivot" type="Node2D" parent="." unique_id=2133185815]
 
-[node name="Body" type="Sprite2D" parent="BodyPivot"]
+[node name="Body" type="Sprite2D" parent="BodyPivot" unique_id=450817577]
 unique_name_in_owner = true
 position = Vector2(-2, -11)
 texture = SubResource("2")
 hframes = 9
 vframes = 5
 
-[node name="WeaponPivot" type="Node2D" parent="BodyPivot"]
+[node name="WeaponPivot" type="Node2D" parent="BodyPivot" unique_id=2078447407]
 position = Vector2(-4, -5)
 
-[node name="RemoteTransform2D" type="RemoteTransform2D" parent="BodyPivot/WeaponPivot"]
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="BodyPivot/WeaponPivot" unique_id=455321580]
 remote_path = NodePath("../../../WeaponManager")
 update_rotation = false
 update_scale = false
 
-[node name="WeaponManager" type="Node2D" parent="."]
+[node name="WeaponManager" type="Node2D" parent="." unique_id=1452366081]
 position = Vector2(-4, -5)
 script = ExtResource("9_1dgai")
 

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://pyyncgy4rlfx"
+path="res://.godot/imported/Dungeon_ambience_–_W_#3-1766768404415.mp3-6ca3c5cc9d466df0a62ad4a2dfd89839.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Dungeon_ambience_–_W_#3-1766768404415.mp3"
+dest_files=["res://.godot/imported/Dungeon_ambience_–_W_#3-1766768404415.mp3-6ca3c5cc9d466df0a62ad4a2dfd89839.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

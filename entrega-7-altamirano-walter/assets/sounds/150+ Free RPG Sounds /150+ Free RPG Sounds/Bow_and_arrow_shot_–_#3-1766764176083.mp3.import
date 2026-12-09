@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b51ywtf4xjcsd"
+path="res://.godot/imported/Bow_and_arrow_shot_–_#3-1766764176083.mp3-84a320ae9f4558117c4f51563fc39218.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Bow_and_arrow_shot_–_#3-1766764176083.mp3"
+dest_files=["res://.godot/imported/Bow_and_arrow_shot_–_#3-1766764176083.mp3-84a320ae9f4558117c4f51563fc39218.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
