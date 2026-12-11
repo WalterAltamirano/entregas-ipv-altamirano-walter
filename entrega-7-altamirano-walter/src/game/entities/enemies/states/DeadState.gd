@@ -6,6 +6,7 @@ extends TurretState
 func enter() -> void:
 	# Seteamos todas las variables de muerte para que no joda
 	character._play_animation(&"dead")
+	character._play_sound_("res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Enemy_death_–_Monste_#2-1766764305947.mp3")
 	character.dead = true
 	character.collision_layer = 0
 	character.collision_mask = 0

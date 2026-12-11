@@ -7,7 +7,7 @@ extends AbstractWeapon
 ## Ataque 1 - Corte normal, daño bajo, buen knockback
 ## Ataque 2 - Corte a distancia, bajo knockback
 ## Ataque 3 - Corte con dash teleport, buen daño, lento en cargar.
-
+@onready var sonido_ataque = $SonidoAtaque;
 @onready var stamina_bar: ProgressBar = $"%StaminaBar"
 @onready var attacks_anim: AnimationPlayer = $AttacksAnim
 @onready var sword_pivot: Node2D = $SwordPivot
@@ -91,6 +91,8 @@ func update_weapon(_delta: float, p_character: Node, can_attack: bool = true) ->
 func attack(type: int) -> void:
 	# No disparo de inmediato, sino que delego a una animación de disparo
 	attacks_anim.play(anim_map[type])
+	sonido_ataque.stream = load("res://assets/sounds/soundza_game_sfx_starter/swords_melee/sword_slash.wav")
+	sonido_ataque.play();
 	aim_point = get_global_mouse_position()
 
 
@@ -103,7 +105,7 @@ func _attack(type: int) -> void:
 		global_position,
 		global_position.direction_to(aim_point))
 	character.sum_stamina(-stamina_drain[type])
-
+	
 
 # Función que maneja el ataque especial de corte con dash.
 # Esta función utiliza queries de Raycast para aplicar daño y determinar
@@ -115,7 +117,6 @@ func _attack_dash(type: int) -> void:
 	# Se determina el punto objetivo
 	aim_point = get_global_mouse_position()
 	var final_point: Vector2 = aim_point
-	
 	# Inicializamos el Raycast que vamos a usar
 	dash_raycast.position = Vector2.ZERO
 	dash_raycast.clear_exceptions()
@@ -159,7 +160,7 @@ func _attack_dash(type: int) -> void:
 		global_position,
 		final_point,
 		global_position.direction_to(aim_point))
-	
+		
 	# Y hacemos algo interesante. Este paso compensa por las colisiones
 	# del cuerpo del jugador, para evitar que la "teletransportación" deje
 	# al personaje atrapado en la colisión del entorno.
@@ -228,7 +229,8 @@ func _attack_dash(type: int) -> void:
 	
 	# Lo sumamos al vector de apuntado (así sigue "mirando" el arma hacia adelante)
 	aim_point += vector_to_final
-	
+	sonido_ataque.stream = load("res://assets/sounds/Sword/dashEspada.wav")
+	sonido_ataque.play();
 	# Le aplicamos una velocidad de lanzamiento y un impulso extra
 	character.velocity = vector_to_final.normalized() * character.h_speed_limit
 	_apply_cut_impulse()
@@ -242,7 +244,6 @@ func _attack_dash(type: int) -> void:
 # consideración solamente el eje X de la normal del objetivo apuntado.
 func _apply_cut_impulse() -> void:
 	character.velocity.x += global_position.direction_to(aim_point).x * extra_impulse
-
 
 # Al terminar las animaciones, entro en "RESET" para limpiar.
 func _on_attacks_anim_animation_finished(_anim_name: StringName) -> void:

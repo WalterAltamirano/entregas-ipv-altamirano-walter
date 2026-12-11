@@ -1,4 +1,4 @@
-[gd_scene load_steps=19 format=3 uid="uid://d1x7egwwqxvb3"]
+[gd_scene format=3 uid="uid://d1x7egwwqxvb3"]
 
 [ext_resource type="Script" uid="uid://42cn0s3ydahc" path="res://src/game/entities/player/weapons/StaffWeapon.gd" id="1"]
 [ext_resource type="Texture2D" uid="uid://dt1ufodscjoao" path="res://assets/textures/fx/hits/hits-4/hits-4-4.png" id="2"]
@@ -183,17 +183,19 @@ _data = {
 &"wind": SubResource("11")
 }
 
-[node name="StaffWeapon" type="Node2D"]
+[node name="StaffWeapon" type="Node2D" unique_id=233673460]
 rotation = -1.5708
 script = ExtResource("1")
 projectile_scenes = Array[PackedScene]([ExtResource("9"), ExtResource("10"), ExtResource("11")])
 weapon_icon = ExtResource("4")
 
-[node name="Sprite" type="Sprite2D" parent="."]
+[node name="SonidoDisparo" type="AudioStreamPlayer" parent="." unique_id=710786862]
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1971850206]
 rotation = 1.5708
 texture = ExtResource("4")
 
-[node name="ManaBar" type="ProgressBar" parent="Sprite"]
+[node name="ManaBar" type="ProgressBar" parent="Sprite" unique_id=1783896560]
 unique_name_in_owner = true
 anchors_preset = -1
 offset_left = -1.0
@@ -207,14 +209,12 @@ max_value = 10.0
 value = 5.0
 show_percentage = false
 
-[node name="WeaponTip" type="Marker2D" parent="."]
+[node name="WeaponTip" type="Marker2D" parent="." unique_id=1441129561]
 position = Vector2(13.0635, -0.165404)
 
-[node name="FXAnim" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_oxybw")
-}
+[node name="FXAnim" type="AnimationPlayer" parent="." unique_id=766368877]
+libraries/ = SubResource("AnimationLibrary_oxybw")
 
-[node name="FX" type="Sprite2D" parent="."]
+[node name="FX" type="Sprite2D" parent="." unique_id=379129148]
 position = Vector2(5, 0)
 scale = Vector2(0.5, 0.5)

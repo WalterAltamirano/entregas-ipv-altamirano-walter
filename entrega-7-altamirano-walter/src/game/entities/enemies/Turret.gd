@@ -8,7 +8,7 @@ signal hp_changed(hp, max_hp)
 @onready var raycast: RayCast2D = $RayCast2D
 @onready var body_anim: AnimatedSprite2D = $Body
 @onready var hp_progress: ProgressBar = $HpProgress
-
+@onready var sonido_disparo:AudioStreamPlayer = $DisparoTorre
 @export var projectile_scene: PackedScene
 @export var pathfinding: PathfindAstar
 
@@ -26,7 +26,11 @@ func _ready() -> void:
 	hp_progress.max_value = max_hp
 	hp_progress.value = hp
 	hp_progress.modulate = Color.TRANSPARENT
-
+	
+func _play_sound_(resourcePath:StringName) -> void:
+	self.sonido_disparo.stream = load(resourcePath)
+	self.sonido_disparo.play();
+		
 
 func initialize(turret_pos: Vector2, projectile_container: Node) -> void:
 	global_position = turret_pos
@@ -43,6 +47,7 @@ func _fire() -> void:
 			fire_position.global_position,
 			fire_position.global_position.direction_to(target.global_position)
 		)
+		self._play_sound_("res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Bow_and_arrow_shot_–_#4-1766764179015.mp3")
 
 
 # Al igual que con el script del player, abstraemos a una función la detección del target

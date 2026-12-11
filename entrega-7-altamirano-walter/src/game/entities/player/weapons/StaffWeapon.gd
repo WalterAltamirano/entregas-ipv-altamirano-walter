@@ -12,7 +12,7 @@ extends AbstractWeapon
 @onready var mana_bar: ProgressBar = $"%ManaBar"
 @onready var weapon_tip: Node2D = $WeaponTip
 @onready var fx_anim: AnimationPlayer = $FXAnim
-
+@onready var sonido_disparo:AudioStreamPlayer = $SonidoDisparo;
 @export var projectile_scenes: Array[PackedScene]
 @export var mana_drain: PackedFloat32Array = PackedFloat32Array([2.0, 1.0, 5.0])
 
@@ -69,6 +69,8 @@ func attack(type: int) -> void:
 		fire_tween.kill()
 	## No disparo de inmediato, sino que delego a una animación de disparo
 	fx_anim.play(anim_map[type])
+	sonido_disparo.stream = load("res://assets/sounds/Sfx pack 4 free/Shoot/Laser_Shoot.wav")
+	sonido_disparo.play();
 	aim_point = get_global_mouse_position()
 
 

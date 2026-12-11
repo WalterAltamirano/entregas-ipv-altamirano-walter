@@ -16,6 +16,7 @@ func enter() -> void:
 		character._play_animation(&"idle_alert")
 	else:
 		character._play_animation(&"idle")
+		character._play_sound_("res://assets/sounds/Enemys/idleEnemy.wav");
 	# Iniciamos el Timer para salir del estado
 	idle_timer.start()
 
