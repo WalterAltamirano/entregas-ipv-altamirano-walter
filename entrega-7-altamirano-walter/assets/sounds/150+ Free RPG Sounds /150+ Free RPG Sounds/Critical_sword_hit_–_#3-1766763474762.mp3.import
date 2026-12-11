@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dt4y1e33rvy1m"
+path="res://.godot/imported/Critical_sword_hit_–_#3-1766763474762.mp3-67310401cca875ffd7e108620d8a8b29.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Critical_sword_hit_–_#3-1766763474762.mp3"
+dest_files=["res://.godot/imported/Critical_sword_hit_–_#3-1766763474762.mp3-67310401cca875ffd7e108620d8a8b29.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

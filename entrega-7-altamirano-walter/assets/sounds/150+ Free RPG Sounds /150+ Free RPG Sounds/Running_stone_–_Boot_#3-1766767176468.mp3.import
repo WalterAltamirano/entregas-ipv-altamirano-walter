@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bapiefyavener"
+path="res://.godot/imported/Running_stone_–_Boot_#3-1766767176468.mp3-0492d79b0badf71045c9418f712575c6.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Running_stone_–_Boot_#3-1766767176468.mp3"
+dest_files=["res://.godot/imported/Running_stone_–_Boot_#3-1766767176468.mp3-0492d79b0badf71045c9418f712575c6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

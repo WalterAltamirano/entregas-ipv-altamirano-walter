@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://wuxqt3yy138d"
+path="res://.godot/imported/sound5.mp3-6a19edc065c12502dcd0a1dc8909a267.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/Sound Jump/sound5.mp3"
+dest_files=["res://.godot/imported/sound5.mp3-6a19edc065c12502dcd0a1dc8909a267.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

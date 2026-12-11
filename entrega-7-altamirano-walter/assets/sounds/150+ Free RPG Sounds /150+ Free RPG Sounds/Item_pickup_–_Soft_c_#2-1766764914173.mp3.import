@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d3u3o688ujl7y"
+path="res://.godot/imported/Item_pickup_–_Soft_c_#2-1766764914173.mp3-8ebad9356486a63da98918e1c3a04e2e.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Item_pickup_–_Soft_c_#2-1766764914173.mp3"
+dest_files=["res://.godot/imported/Item_pickup_–_Soft_c_#2-1766764914173.mp3-8ebad9356486a63da98918e1c3a04e2e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

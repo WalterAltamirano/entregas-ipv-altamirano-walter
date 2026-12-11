@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://din1vkaqpbj1b"
+path="res://.godot/imported/Bridge_creak_–_Old_w_#1-1766767266448.mp3-ae89cbb36f4f7c12f99d2e7049962468.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Bridge_creak_–_Old_w_#1-1766767266448.mp3"
+dest_files=["res://.godot/imported/Bridge_creak_–_Old_w_#1-1766767266448.mp3-ae89cbb36f4f7c12f99d2e7049962468.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

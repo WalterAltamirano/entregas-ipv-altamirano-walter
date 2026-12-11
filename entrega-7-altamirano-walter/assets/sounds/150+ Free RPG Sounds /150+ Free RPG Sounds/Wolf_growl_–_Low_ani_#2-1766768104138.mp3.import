@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dnsaajbv2phxq"
+path="res://.godot/imported/Wolf_growl_–_Low_ani_#2-1766768104138.mp3-5d6cf03f22daa13b58d082fa9a1196a3.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Wolf_growl_–_Low_ani_#2-1766768104138.mp3"
+dest_files=["res://.godot/imported/Wolf_growl_–_Low_ani_#2-1766768104138.mp3-5d6cf03f22daa13b58d082fa9a1196a3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

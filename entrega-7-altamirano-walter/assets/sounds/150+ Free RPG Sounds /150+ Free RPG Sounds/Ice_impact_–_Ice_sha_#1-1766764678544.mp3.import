@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://3se7si7c2l7h"
+path="res://.godot/imported/Ice_impact_–_Ice_sha_#1-1766764678544.mp3-b5f45a70ecea6e640d69a0b6a2563af6.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Ice_impact_–_Ice_sha_#1-1766764678544.mp3"
+dest_files=["res://.godot/imported/Ice_impact_–_Ice_sha_#1-1766764678544.mp3-b5f45a70ecea6e640d69a0b6a2563af6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

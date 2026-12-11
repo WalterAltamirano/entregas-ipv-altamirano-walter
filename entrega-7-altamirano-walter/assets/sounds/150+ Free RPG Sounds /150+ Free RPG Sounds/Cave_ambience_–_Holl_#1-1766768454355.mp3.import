@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ch5aopm4s8qhr"
+path="res://.godot/imported/Cave_ambience_–_Holl_#1-1766768454355.mp3-e9c98d1499303b28f5ee99bdb94893dd.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Cave_ambience_–_Holl_#1-1766768454355.mp3"
+dest_files=["res://.godot/imported/Cave_ambience_–_Holl_#1-1766768454355.mp3-e9c98d1499303b28f5ee99bdb94893dd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

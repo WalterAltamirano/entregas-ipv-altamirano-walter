@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://byy7q34341otf"
+path="res://.godot/imported/Player_hurt_–_Short__#2-1766764349848.mp3-78e883393cf3dfab7e6b3a5c5bf6a9d0.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Player_hurt_–_Short__#2-1766764349848.mp3"
+dest_files=["res://.godot/imported/Player_hurt_–_Short__#2-1766764349848.mp3-78e883393cf3dfab7e6b3a5c5bf6a9d0.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

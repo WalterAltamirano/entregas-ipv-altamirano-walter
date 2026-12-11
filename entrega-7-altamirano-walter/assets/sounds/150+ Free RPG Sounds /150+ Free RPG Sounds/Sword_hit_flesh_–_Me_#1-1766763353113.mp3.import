@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://otleqg6vaheu"
+path="res://.godot/imported/Sword_hit_flesh_–_Me_#1-1766763353113.mp3-ad75fc0192749b10750e50d146ca7656.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Sword_hit_flesh_–_Me_#1-1766763353113.mp3"
+dest_files=["res://.godot/imported/Sword_hit_flesh_–_Me_#1-1766763353113.mp3-ad75fc0192749b10750e50d146ca7656.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

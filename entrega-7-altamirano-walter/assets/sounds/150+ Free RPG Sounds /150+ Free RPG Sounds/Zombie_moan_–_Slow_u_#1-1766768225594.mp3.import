@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://hvexjo8hjcnf"
+path="res://.godot/imported/Zombie_moan_–_Slow_u_#1-1766768225594.mp3-7d9f319df7384a761d950f34b2a7d35b.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Zombie_moan_–_Slow_u_#1-1766768225594.mp3"
+dest_files=["res://.godot/imported/Zombie_moan_–_Slow_u_#1-1766768225594.mp3-7d9f319df7384a761d950f34b2a7d35b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

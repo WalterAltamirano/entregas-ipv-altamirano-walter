@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://x3fp7ovx5r8d"
+path="res://.godot/imported/Lever_pull_–_Mechani_#1-1766767013449.mp3-73fc3f379f1dca93a2f381dccbdbee09.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Lever_pull_–_Mechani_#1-1766767013449.mp3"
+dest_files=["res://.godot/imported/Lever_pull_–_Mechani_#1-1766767013449.mp3-73fc3f379f1dca93a2f381dccbdbee09.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

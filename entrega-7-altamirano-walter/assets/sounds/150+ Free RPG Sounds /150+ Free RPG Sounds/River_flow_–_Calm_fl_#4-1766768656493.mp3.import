@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://usmif5ummd5n"
+path="res://.godot/imported/River_flow_–_Calm_fl_#4-1766768656493.mp3-44bc54d2933c72ddd1f017796af26604.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/River_flow_–_Calm_fl_#4-1766768656493.mp3"
+dest_files=["res://.godot/imported/River_flow_–_Calm_fl_#4-1766768656493.mp3-44bc54d2933c72ddd1f017796af26604.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

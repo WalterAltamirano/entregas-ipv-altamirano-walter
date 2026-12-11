@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cfhm47i47l0au"
+path="res://.godot/imported/Footstep_water_–_Sha_#4-1766767887803.mp3-5e72de401155414a0529a6ee080735cf.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Footstep_water_–_Sha_#4-1766767887803.mp3"
+dest_files=["res://.godot/imported/Footstep_water_–_Sha_#4-1766767887803.mp3-5e72de401155414a0529a6ee080735cf.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dpvuapibgxyi6"
+path="res://.godot/imported/Dagger_stab_–_Quick__#2-1766764090266.mp3-9c14a8cbec76b52cd934e177ad29e7b0.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Dagger_stab_–_Quick__#2-1766764090266.mp3"
+dest_files=["res://.godot/imported/Dagger_stab_–_Quick__#2-1766764090266.mp3-9c14a8cbec76b52cd934e177ad29e7b0.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

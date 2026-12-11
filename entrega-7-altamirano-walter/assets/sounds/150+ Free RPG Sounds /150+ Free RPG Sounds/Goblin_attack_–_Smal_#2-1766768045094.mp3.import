@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://iw3yvwonlrfw"
+path="res://.godot/imported/Goblin_attack_–_Smal_#2-1766768045094.mp3-b4dbfcafc80be49ae49069deff88eb76.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Goblin_attack_–_Smal_#2-1766768045094.mp3"
+dest_files=["res://.godot/imported/Goblin_attack_–_Smal_#2-1766768045094.mp3-b4dbfcafc80be49ae49069deff88eb76.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

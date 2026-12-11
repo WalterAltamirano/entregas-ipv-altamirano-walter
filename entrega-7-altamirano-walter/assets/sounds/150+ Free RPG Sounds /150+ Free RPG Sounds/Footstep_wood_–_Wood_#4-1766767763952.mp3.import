@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c4c0qwuab0ang"
+path="res://.godot/imported/Footstep_wood_–_Wood_#4-1766767763952.mp3-22afcfa6dac635173474c3a7cedd0693.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Footstep_wood_–_Wood_#4-1766767763952.mp3"
+dest_files=["res://.godot/imported/Footstep_wood_–_Wood_#4-1766767763952.mp3-22afcfa6dac635173474c3a7cedd0693.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

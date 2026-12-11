@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://lighcxgbpujw"
+path="res://.godot/imported/Button_click_–_Clean_#3-1766767618113.mp3-8cea896de4ca01fc5f3db85eae08d655.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Button_click_–_Clean_#3-1766767618113.mp3"
+dest_files=["res://.godot/imported/Button_click_–_Clean_#3-1766767618113.mp3-8cea896de4ca01fc5f3db85eae08d655.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

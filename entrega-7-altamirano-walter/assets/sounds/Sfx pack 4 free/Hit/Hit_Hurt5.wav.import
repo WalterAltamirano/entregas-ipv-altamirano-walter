@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cy8dt3v20vxn1"
+path="res://.godot/imported/Hit_Hurt5.wav-03de0a57d1e050f0b72c862b36df33dc.sample"
+
+[deps]
+
+source_file="res://assets/sounds/Sfx pack 4 free/Hit/Hit_Hurt5.wav"
+dest_files=["res://.godot/imported/Hit_Hurt5.wav-03de0a57d1e050f0b72c862b36df33dc.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

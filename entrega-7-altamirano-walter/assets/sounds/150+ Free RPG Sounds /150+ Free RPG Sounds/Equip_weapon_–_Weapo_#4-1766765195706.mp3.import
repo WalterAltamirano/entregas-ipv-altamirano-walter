@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://iimgbt4umc6k"
+path="res://.godot/imported/Equip_weapon_–_Weapo_#4-1766765195706.mp3-6276634394cd37c83f03fa8e31eb5e40.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Equip_weapon_–_Weapo_#4-1766765195706.mp3"
+dest_files=["res://.godot/imported/Equip_weapon_–_Weapo_#4-1766765195706.mp3-6276634394cd37c83f03fa8e31eb5e40.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

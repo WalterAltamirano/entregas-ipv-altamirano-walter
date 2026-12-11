@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d2u72jghokhfl"
+path="res://.godot/imported/Torch_fire_–_Small_f_#2-1766768548120.mp3-c8b4de34a3e64ae60ff8fbbb0b90b384.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Torch_fire_–_Small_f_#2-1766768548120.mp3"
+dest_files=["res://.godot/imported/Torch_fire_–_Small_f_#2-1766768548120.mp3-c8b4de34a3e64ae60ff8fbbb0b90b384.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
