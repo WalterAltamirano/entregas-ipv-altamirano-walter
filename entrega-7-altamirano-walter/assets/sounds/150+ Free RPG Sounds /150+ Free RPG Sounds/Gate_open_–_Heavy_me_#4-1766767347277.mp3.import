@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://xc167ag57s8s"
+path="res://.godot/imported/Gate_open_–_Heavy_me_#4-1766767347277.mp3-9405240bf605bad7940510bf940e9d70.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Gate_open_–_Heavy_me_#4-1766767347277.mp3"
+dest_files=["res://.godot/imported/Gate_open_–_Heavy_me_#4-1766767347277.mp3-9405240bf605bad7940510bf940e9d70.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

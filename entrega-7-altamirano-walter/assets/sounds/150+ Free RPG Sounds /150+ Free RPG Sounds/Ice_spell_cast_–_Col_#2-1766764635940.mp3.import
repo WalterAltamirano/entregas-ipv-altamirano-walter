@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bj77n1tunekiw"
+path="res://.godot/imported/Ice_spell_cast_–_Col_#2-1766764635940.mp3-9be5ee196e3454bca05e35b72952d178.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Ice_spell_cast_–_Col_#2-1766764635940.mp3"
+dest_files=["res://.godot/imported/Ice_spell_cast_–_Col_#2-1766764635940.mp3-9be5ee196e3454bca05e35b72952d178.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

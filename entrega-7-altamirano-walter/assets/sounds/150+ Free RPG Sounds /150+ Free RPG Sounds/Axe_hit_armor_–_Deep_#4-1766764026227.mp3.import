@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://xxs0miwr6txp"
+path="res://.godot/imported/Axe_hit_armor_–_Deep_#4-1766764026227.mp3-96f7ecd517078bf260310dfd8a31bbc3.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Axe_hit_armor_–_Deep_#4-1766764026227.mp3"
+dest_files=["res://.godot/imported/Axe_hit_armor_–_Deep_#4-1766764026227.mp3-96f7ecd517078bf260310dfd8a31bbc3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

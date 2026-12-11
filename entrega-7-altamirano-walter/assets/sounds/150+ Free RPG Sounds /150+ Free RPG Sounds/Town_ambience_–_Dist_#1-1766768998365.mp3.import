@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dkg4ullekyqae"
+path="res://.godot/imported/Town_ambience_–_Dist_#1-1766768998365.mp3-82d10db9fe43b6c5fff50787466aa311.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Town_ambience_–_Dist_#1-1766768998365.mp3"
+dest_files=["res://.godot/imported/Town_ambience_–_Dist_#1-1766768998365.mp3-82d10db9fe43b6c5fff50787466aa311.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

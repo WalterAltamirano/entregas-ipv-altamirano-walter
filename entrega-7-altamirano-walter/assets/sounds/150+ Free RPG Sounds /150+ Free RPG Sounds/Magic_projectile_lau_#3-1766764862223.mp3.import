@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b25h5mv8545bt"
+path="res://.godot/imported/Magic_projectile_lau_#3-1766764862223.mp3-514d05b3d0c54ff8f932e37f050b9809.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Magic_projectile_lau_#3-1766764862223.mp3"
+dest_files=["res://.godot/imported/Magic_projectile_lau_#3-1766764862223.mp3-514d05b3d0c54ff8f932e37f050b9809.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

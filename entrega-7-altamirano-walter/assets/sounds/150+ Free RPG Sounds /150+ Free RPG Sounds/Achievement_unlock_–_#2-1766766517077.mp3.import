@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://fxlspoe8e3t5"
+path="res://.godot/imported/Achievement_unlock_–_#2-1766766517077.mp3-e4e13a634d25bd221c1bfa49df5e4d0f.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Achievement_unlock_–_#2-1766766517077.mp3"
+dest_files=["res://.godot/imported/Achievement_unlock_–_#2-1766766517077.mp3-e4e13a634d25bd221c1bfa49df5e4d0f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

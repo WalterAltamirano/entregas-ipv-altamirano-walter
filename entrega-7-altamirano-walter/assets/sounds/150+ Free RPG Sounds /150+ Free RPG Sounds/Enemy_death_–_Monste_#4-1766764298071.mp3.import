@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dixle5d8wfrxh"
+path="res://.godot/imported/Enemy_death_–_Monste_#4-1766764298071.mp3-29a8dfb525b52f4165aff0e6f319f471.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Enemy_death_–_Monste_#4-1766764298071.mp3"
+dest_files=["res://.godot/imported/Enemy_death_–_Monste_#4-1766764298071.mp3-29a8dfb525b52f4165aff0e6f319f471.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

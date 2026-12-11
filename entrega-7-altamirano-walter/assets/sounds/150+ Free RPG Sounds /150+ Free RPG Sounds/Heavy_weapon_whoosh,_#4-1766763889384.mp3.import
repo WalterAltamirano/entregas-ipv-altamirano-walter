@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c04lxo8wrm2mu"
+path="res://.godot/imported/Heavy_weapon_whoosh,_#4-1766763889384.mp3-21294adc96a686239cbf236a01d89e02.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Heavy_weapon_whoosh,_#4-1766763889384.mp3"
+dest_files=["res://.godot/imported/Heavy_weapon_whoosh,_#4-1766763889384.mp3-21294adc96a686239cbf236a01d89e02.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

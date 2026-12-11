@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://crhown2mkuy6v"
+path="res://.godot/imported/Footstep_grass_–_Sof_#2-1766767688744.mp3-ec377eed6c95bbca1c5fc3621cebd558.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Footstep_grass_–_Sof_#2-1766767688744.mp3"
+dest_files=["res://.godot/imported/Footstep_grass_–_Sof_#2-1766767688744.mp3-ec377eed6c95bbca1c5fc3621cebd558.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

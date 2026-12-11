@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ckbvpp31vduxs"
+path="res://.godot/imported/Lightning_cast_–_Ele_#1-1766764720689.mp3-447005054f6973928a73b6bc4cfae105.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Lightning_cast_–_Ele_#1-1766764720689.mp3"
+dest_files=["res://.godot/imported/Lightning_cast_–_Ele_#1-1766764720689.mp3-447005054f6973928a73b6bc4cfae105.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

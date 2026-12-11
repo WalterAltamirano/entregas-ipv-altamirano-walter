@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dgd4xq6mktoab"
+path="res://.godot/imported/Goblin_laugh_–_High-_#4-1766767984387.mp3-cf61630d3836ec8b3f6f6f90512d77a1.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Goblin_laugh_–_High-_#4-1766767984387.mp3"
+dest_files=["res://.godot/imported/Goblin_laugh_–_High-_#4-1766767984387.mp3-cf61630d3836ec8b3f6f6f90512d77a1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dxvoiaqtdws"
+path="res://.godot/imported/Forest_ambience_–_Wi_#1-1766769061255.mp3-dc2b0a26c86391c4afae4afce052956a.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Forest_ambience_–_Wi_#1-1766769061255.mp3"
+dest_files=["res://.godot/imported/Forest_ambience_–_Wi_#1-1766769061255.mp3-dc2b0a26c86391c4afae4afce052956a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

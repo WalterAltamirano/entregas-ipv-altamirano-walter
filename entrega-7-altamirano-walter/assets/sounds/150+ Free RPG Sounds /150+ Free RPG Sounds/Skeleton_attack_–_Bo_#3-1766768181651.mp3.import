@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bynpv2oqnxtqc"
+path="res://.godot/imported/Skeleton_attack_–_Bo_#3-1766768181651.mp3-c32aa0a94721293dad2f135e949d7a09.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Skeleton_attack_–_Bo_#3-1766768181651.mp3"
+dest_files=["res://.godot/imported/Skeleton_attack_–_Bo_#3-1766768181651.mp3-c32aa0a94721293dad2f135e949d7a09.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

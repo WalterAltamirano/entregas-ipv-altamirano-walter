@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://v7abdm28ejnf"
+path="res://.godot/imported/Shield_block_–_Metal_#1-1766764259584.mp3-0ffa042e993293a0d359861bfb39fbc8.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Shield_block_–_Metal_#1-1766764259584.mp3"
+dest_files=["res://.godot/imported/Shield_block_–_Metal_#1-1766764259584.mp3-0ffa042e993293a0d359861bfb39fbc8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

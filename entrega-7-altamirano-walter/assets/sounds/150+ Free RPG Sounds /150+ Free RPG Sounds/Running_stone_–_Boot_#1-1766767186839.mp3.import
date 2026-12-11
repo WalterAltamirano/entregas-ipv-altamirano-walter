@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cwp8n0s6g5ul4"
+path="res://.godot/imported/Running_stone_–_Boot_#1-1766767186839.mp3-963d26bd638ca8a644ed5c977427c980.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Running_stone_–_Boot_#1-1766767186839.mp3"
+dest_files=["res://.godot/imported/Running_stone_–_Boot_#1-1766767186839.mp3-963d26bd638ca8a644ed5c977427c980.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

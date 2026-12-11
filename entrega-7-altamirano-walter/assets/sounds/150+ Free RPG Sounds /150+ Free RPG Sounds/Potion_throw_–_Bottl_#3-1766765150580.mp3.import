@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cvjdv1eh2tqn6"
+path="res://.godot/imported/Potion_throw_–_Bottl_#3-1766765150580.mp3-5edcc7d46d970f1329b23aaae7318992.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Potion_throw_–_Bottl_#3-1766765150580.mp3"
+dest_files=["res://.godot/imported/Potion_throw_–_Bottl_#3-1766765150580.mp3-5edcc7d46d970f1329b23aaae7318992.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

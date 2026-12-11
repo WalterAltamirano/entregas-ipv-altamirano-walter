@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cegjio3blnse1"
+path="res://.godot/imported/Running_on_wood_–_Wo_#3-1766767816223.mp3-4c2f860c8bbb39074d8cf4926ddd9691.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Running_on_wood_–_Wo_#3-1766767816223.mp3"
+dest_files=["res://.godot/imported/Running_on_wood_–_Wo_#3-1766767816223.mp3-4c2f860c8bbb39074d8cf4926ddd9691.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

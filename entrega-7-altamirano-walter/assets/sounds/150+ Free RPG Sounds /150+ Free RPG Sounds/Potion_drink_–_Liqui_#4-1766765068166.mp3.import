@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bwpsrm5wxo61c"
+path="res://.godot/imported/Potion_drink_–_Liqui_#4-1766765068166.mp3-5e3c35d1825e712ad2d62c9d36a0685f.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Potion_drink_–_Liqui_#4-1766765068166.mp3"
+dest_files=["res://.godot/imported/Potion_drink_–_Liqui_#4-1766765068166.mp3-5e3c35d1825e712ad2d62c9d36a0685f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

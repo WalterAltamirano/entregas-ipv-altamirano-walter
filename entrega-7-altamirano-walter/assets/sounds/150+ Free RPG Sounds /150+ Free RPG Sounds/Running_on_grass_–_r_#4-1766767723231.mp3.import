@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dkcsixocxb5ku"
+path="res://.godot/imported/Running_on_grass_–_r_#4-1766767723231.mp3-d04f3aa0a288d2133a94fd274eec4b35.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Running_on_grass_–_r_#4-1766767723231.mp3"
+dest_files=["res://.godot/imported/Running_on_grass_–_r_#4-1766767723231.mp3-d04f3aa0a288d2133a94fd274eec4b35.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

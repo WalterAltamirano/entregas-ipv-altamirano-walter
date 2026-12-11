@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bq5rf0l7q5ohp"
+path="res://.godot/imported/Running_on_water_–_S_#3-1766767924902.mp3-75cab56ac7a70540f438ef742f1a5128.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/150+ Free RPG Sounds /150+ Free RPG Sounds/Running_on_water_–_S_#3-1766767924902.mp3"
+dest_files=["res://.godot/imported/Running_on_water_–_S_#3-1766767924902.mp3-75cab56ac7a70540f438ef742f1a5128.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
